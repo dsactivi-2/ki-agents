@@ -16,7 +16,7 @@ export class AgentLoader {
 
   loadAgentProfiles() {
     const agentsDir = join(__dirname, '../../agents');
-    const files = readdirSync(agentsDir).filter(f => f.endsWith('_OPTIMIZED.json'));
+    const files = readdirSync(agentsDir).filter(f => f.endsWith('_OPTIMIZED_v2.json') || f.endsWith('_OPTIMIZED.json'));
 
     console.log(`📦 Loading ${files.length} agent profiles...`);
 
